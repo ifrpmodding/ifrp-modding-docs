@@ -26,4 +26,6 @@ Va nel garage RUBATO. Dopo un riavvio torna nel garage indicato in `Config.Datab
 
 ### Posso modificare lo script?
 
-Sì, puoi modificare `config.lua` e `fxmanifest.lua`. I file con la logica di client e server (`client.lua` e `server.lua`) non sono pensati per essere modificati.
+Puoi modificare solo `config.lua`. Lo script è sotto escrow, quindi gli altri file non vanno modificati.
+
+Se uno script viene venduto come open source, può essere modificato, ma vale sempre la regola di chi ha creato il software.
