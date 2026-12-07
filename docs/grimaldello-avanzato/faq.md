@@ -28,4 +28,4 @@ Va nel garage RUBATO. Dopo un riavvio torna nel garage indicato in `Config.Datab
 
 Puoi modificare solo `config.lua`. Lo script è sotto escrow, quindi gli altri file non vanno modificati.
 
-Se uno script viene venduto come open source, può essere modificato, ma vale sempre la regola di chi ha creato il software.
+Gli script open source possono essere modificati, ma vale sempre la regola di chi ha creato il software. Gli script open source non sono rivendibili in nessun caso.
