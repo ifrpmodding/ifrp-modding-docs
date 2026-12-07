@@ -5,6 +5,8 @@ site_description: Documentazione degli script IFRP Modding
 theme:
   name: material
   language: it
+  logo: assets/logo.png
+  favicon: assets/logo.png
   features:
     - navigation.sections
     - navigation.top
