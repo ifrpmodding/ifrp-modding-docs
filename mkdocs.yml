@@ -1,0 +1,33 @@
+site_name: IFRP Modding Docs
+site_url: https://ifrpmodding.github.io/ifrp-modding-docs/
+site_description: Documentazione degli script IFRP Modding
+
+theme:
+  name: material
+  language: it
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: false
+
+nav:
+  - Benvenuto: index.md
+  - IFRP RISORSE:
+      - IFRP FPS:
+          - ifrp-fps/index.md
+          - Installazione: ifrp-fps/installazione.md
+          - Modalità FPS: ifrp-fps/modalita-fps.md
+          - Consigli grafici: ifrp-fps/consigli-grafici.md
+          - F.A.Q.: ifrp-fps/faq.md
+      - Grimaldello Avanzato:
+          - grimaldello-avanzato/index.md
+          - Installazione: grimaldello-avanzato/installazione.md
+          - Gameplay: grimaldello-avanzato/gameplay.md
+          - Configurazione: grimaldello-avanzato/configurazione.md
+          - F.A.Q.: grimaldello-avanzato/faq.md
