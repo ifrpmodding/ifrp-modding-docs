@@ -46,7 +46,9 @@ Ad ogni scasso riuscito viene inviato un messaggio con targa, nome e ID del gioc
 
 | Valore | Significato |
 | -------------------------- | ----------------------------------------------------------------- |
-| `ox_inventory` | Oggetto `keys` con la targa nei metadata (predefinito) |
+| `auto` | Usa IFRP_Chiavi se è avviato, altrimenti `ox_inventory` (predefinito) |
+| `ifrp_chiavi` | Usa l'export `AddKeyToPlayerWithoutVehicle` di IFRP_Chiavi |
+| `ox_inventory` | Oggetto `keys` con la targa nei metadata |
 | `event` | Chiama l'evento server `Config.Keys.event` con `(source, plate)` |
 | `none` | Nessuna chiave |
 
