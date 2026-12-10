@@ -8,6 +8,7 @@ Tutte le impostazioni sono nel file `config.lua`. Dopo ogni modifica riavvia la 
 | -------------------------- | ---------------------- | ----------------------------------------------------------------- |
 | `Config.BreakChance` | `50` | Probabilità (0-100) che il grimaldello si rompa dopo un tentativo fallito |
 | `Config.ConsumeOnSuccess` | `true` | Il grimaldello viene consumato dopo uno scasso riuscito |
+| `Config.ServerMaxDistance` | `8.0` | Distanza massima (metri) tra giocatore e veicolo controllata dal server |
 
 ### Database veicoli
 
