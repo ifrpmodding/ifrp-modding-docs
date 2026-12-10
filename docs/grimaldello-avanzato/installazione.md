@@ -3,11 +3,12 @@
 ### Requisiti
 
 * Server FiveM con OneSync
+* ESX (`es_extended`)
 * `ox_lib`
 * `ox_inventory`
 * `oxmysql`
+* `lb-tablet`, usato per la segnalazione alla polizia
 * Tabella dei veicoli compatibile (per impostazione predefinita `owned_vehicles`)
-* `lb-tablet`, solo se vuoi la segnalazione alla polizia
 
 ### Passaggi
 
@@ -17,7 +18,7 @@ Copia la cartella `IFRP_grimaldelloavanzato` nella cartella resources del server
 
 #### 2. Avvia la risorsa
 
-Aggiungi questa riga in `server.cfg`:
+Aggiungi questa riga in `server.cfg`, dopo le dipendenze:
 
 `ensure IFRP_grimaldelloavanzato`
 
@@ -31,7 +32,7 @@ Apri `ox_inventory/data/items.lua` e aggiungi questa voce:
     weight = 100,
     stack = true,
     close = true,
-    description = 'Strumento per scassinare le serrature dei veicoli privati.',
+    description = 'Strumento di alta precisione per bypassare e scassinare le serrature dei veicoli privati.',
     client = {
         export = 'IFRP_grimaldelloavanzato.useLockpick'
     }
@@ -40,15 +41,7 @@ Apri `ox_inventory/data/items.lua` e aggiungi questa voce:
 
 #### 4. Controlla la configurazione
 
-Apri `config.lua` e verifica almeno:
-
-`Config.Database`: nome della tabella e delle colonne dei veicoli
-
-`Config.Keys`: come viene creata la chiave dopo lo scasso
-
-`Config.Dispatch`: segnalazione alla polizia, oppure disattivata
-
-Vedi [Configurazione](configurazione.md) per tutti i valori.
+Apri `config.lua` e verifica almeno `VehicleTable`, `StateColumn`, `GarageColumn` e `DefaultGarageName`. Vedi [Configurazione](configurazione.md) per tutti i valori.
 
 #### 5. Riavvia il server
 
@@ -56,6 +49,6 @@ Riavvia il server o fai restart `IFRP_grimaldelloavanzato`. Controlla la console
 
 ### Se qualcosa non funziona
 
-* Controlla che `ox_lib`, `ox_inventory` e `oxmysql` siano avviati prima della risorsa.
+* Controlla che `es_extended`, `ox_lib`, `ox_inventory`, `oxmysql` e `lb-tablet` siano avviati prima della risorsa.
 * Controlla che l'oggetto `grimaldello_avanzato` sia presente in `items.lua`.
-* Se il veicolo non viene riconosciuto, controlla i nomi di tabella e colonne in `Config.Database`.
+* Se il veicolo non viene riconosciuto, controlla `VehicleTable`, `StateColumn` e `GarageColumn` in `config.lua`.

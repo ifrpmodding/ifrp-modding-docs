@@ -13,25 +13,25 @@ Al termine le portiere si sbloccano e l'allarme suona.
 
 * Le portiere si sbloccano.
 * Il giocatore riceve la chiave del veicolo.
-* Il grimaldello viene consumato, se l'opzione è attiva.
-* Il veicolo risulta rubato: va nel garage dedicato e non è più disponibile nel garage normale.
-* La polizia riceve la segnalazione, se è attiva.
+* Il grimaldello viene consumato, se `Config.ConsumeOnSuccess` è `true`.
+* Il veicolo risulta rubato: va nel garage `RUBATO` e non è più disponibile nel garage normale.
+* La polizia riceve la segnalazione tramite lb-tablet.
 
 ### Esito fallito
 
-Compare la notifica "Hai fallito lo scasso!". Il grimaldello può rompersi.
+Compare la notifica "Hai fallito lo scasso!". Il grimaldello può rompersi, con probabilità `Config.BreakChance`.
 
 ### Annullato
 
-Se ti allontani o annulli la barra, compare la notifica "Azione annullata." e parte un tempo di attesa prima del tentativo successivo.
+Se annulli la barra di progresso, compare la notifica "Azione annullata.".
 
 ### Quando non puoi scassinare
 
-* Non ci sono veicoli vicini.
+* Non ci sono veicoli vicini entro 3 metri.
 * Il veicolo è già aperto.
 * Non hai il grimaldello nell'inventario.
-* Hai appena fatto un tentativo e il tempo di attesa non è ancora finito.
+* Un tentativo è già in corso.
 
 ### Veicolo rubato
 
-Un veicolo scassinato con successo va nel garage RUBATO e non può essere ritirato dal garage normale. Dopo un riavvio del server torna disponibile nel garage standard, a seconda della configurazione.
+Un veicolo scassinato con successo va nel garage `RUBATO` e non può essere ritirato dal garage normale. Dopo un riavvio del server torna nel garage indicato in `Config.DefaultGarageName`, se `Config.BlockImpound` è `true`.

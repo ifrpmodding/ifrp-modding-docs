@@ -4,34 +4,31 @@ Tutte le impostazioni sono nel file `config.lua`. Dopo ogni modifica riavvia la 
 
 ### Impostazioni generali
 
-`Config.Item` (predefinito grimaldello\_avanzato): nome dell'oggetto che serve per scassinare.
-
-`Config.BreakChance` (50): probabilità che il grimaldello si rompa dopo un tentativo fallito.
-
-`Config.ConsumeOnSuccess` (true): il grimaldello viene consumato dopo uno scasso riuscito.
-
-`Config.Cooldown` (120): secondi di attesa prima del tentativo successivo.
-
-`Config.MaxDistance` (3.0): distanza massima dal veicolo per iniziare lo scasso, in metri.
-
-`Config.ServerMaxDistance` (8.0): distanza massima controllata dal server, in metri.
-
-`Config.ProgressDuration` (7500): durata della barra di progresso, in millisecondi.
-
-### Minigioco
-
-`Config.Minigame` (easy, easy, medium): difficoltà dei round del minigioco.
-
-`Config.MinigameKeys` (w, a, s, d): tasti usati nel minigioco.
+| Valore | Predefinito | Significato |
+| -------------------------- | ---------------------- | ----------------------------------------------------------------- |
+| `Config.BreakChance` | `50` | Probabilità (0-100) che il grimaldello si rompa dopo un tentativo fallito |
+| `Config.ConsumeOnSuccess` | `true` | Il grimaldello viene consumato dopo uno scasso riuscito |
 
 ### Database veicoli
 
-`Config.Database` indica dove leggere e scrivere i veicoli: table (owned\_vehicles), plateColumn (plate), stateColumn (stored), stateOutValue (0), garageColumn (garage), stolenGarage (RUBATO), restoreGarage (1), blockImpound (true). Se il tuo database usa nomi diversi, cambia questi valori.
+Se il tuo database usa nomi diversi, cambia questi valori.
 
-### Chiavi
+| Valore | Predefinito | Significato |
+| -------------------------- | ---------------------- | ----------------------------------------------------------------- |
+| `Config.VehicleTable` | `owned_vehicles` | Tabella dei veicoli |
+| `Config.StateColumn` | `stored` | Colonna dello stato del veicolo |
+| `Config.StateOutValue` | `0` | Valore quando il veicolo è fuori dal garage |
+| `Config.GarageColumn` | `garage` | Colonna del garage |
+| `Config.StolenGarageName` | `RUBATO` | Garage in cui va il veicolo rubato |
+| `Config.DefaultGarageName` | `1` | Garage in cui tornano i veicoli rubati dopo il riavvio |
+| `Config.BlockImpound` | `true` | Blocca il veicolo rubato fino al riavvio del server |
 
-`Config.Keys` decide come viene creata la chiave dopo lo scasso: ox\_inventory (chiave come oggetto keys con la targa nei metadata), event (scatena `Config.Keys.event` con source e plate), none (nessuna chiave).
+### Valori fissi nel codice
 
-### Segnalazione alla polizia
+Questi valori non si cambiano da `config.lua`:
 
-`Config.Dispatch` gestisce la segnalazione: enabled (true), mode (lb-tablet, oppure event o none), job (police), code (10-90), priority (high), title (Furto di veicolo in corso), time (60), offset (40 metri, spostamento casuale della zona), radius (50.0 metri, raggio della zona). Con `mode` = `'event'` viene scatenato `Config.Dispatch.event` con (plate, coords).
+* Distanza massima dal veicolo: 3 metri.
+* Minigioco: difficoltà `easy`, `easy`, `medium` con i tasti W, A, S e D.
+* Barra di progresso: 7,5 secondi.
+* Chiave: viene data come oggetto `keys` con la targa nei metadata, tramite `ox_inventory`.
+* Segnalazione alla polizia: sempre attiva tramite `lb-tablet`, lavoro `police`, codice `10-90`, priorità alta, durata 60 secondi, zona spostata di circa 40 metri e raggio di 50 metri.

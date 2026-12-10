@@ -6,23 +6,19 @@ Sì, IFRP Modding by Fefeccio lo offre gratuitamente.
 
 ### Funziona con ESX o QBCore?
 
-Lo script usa `ox_lib`, `ox_inventory` e `oxmysql`. Prima di installarlo, controlla che la tabella dei veicoli corrisponda a `Config.Database`.
+Funziona con ESX (`es_extended`). Richiede anche `ox_lib`, `ox_inventory`, `oxmysql` e `lb-tablet`. Prima di installarlo, controlla che la tabella dei veicoli corrisponda a `Config.VehicleTable`.
 
 ### Serve `lb-tablet`?
 
-No. Serve solo se vuoi la segnalazione alla polizia con `Config.Dispatch.mode` = `'lb-tablet'`. Altrimenti puoi usare `event` oppure `none`.
+Sì. La segnalazione alla polizia è sempre attiva e passa da `lb-tablet`.
 
 ### Il grimaldello si rompe sempre?
 
 No. La rottura dipende da `Config.BreakChance`.
 
-### Posso cambiare il tempo tra un tentativo e l'altro?
-
-Sì, con `Config.Cooldown`.
-
 ### Un veicolo scassinato resta rubato?
 
-Va nel garage RUBATO. Dopo un riavvio torna nel garage indicato in `Config.Database.restoreGarage`.
+Va nel garage `RUBATO`. Dopo un riavvio torna nel garage indicato in `Config.DefaultGarageName`.
 
 ### Posso modificare lo script?
 
