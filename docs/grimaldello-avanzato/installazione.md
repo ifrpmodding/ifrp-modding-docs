@@ -7,7 +7,7 @@
 * `ox_lib`
 * `ox_inventory`
 * `oxmysql`
-* `lb-tablet`, usato per la segnalazione alla polizia
+* `lb-tablet`, solo se usi la segnalazione con lb-tablet
 * Tabella dei veicoli compatibile (per impostazione predefinita `owned_vehicles`)
 
 ### Passaggi

@@ -10,7 +10,7 @@ Funziona con ESX (`es_extended`). Richiede anche `ox_lib`, `ox_inventory`, `oxmy
 
 ### Serve `lb-tablet`?
 
-Sì. La segnalazione alla polizia è sempre attiva e passa da `lb-tablet`.
+No, solo se usi la segnalazione con `lb-tablet`. Puoi usare un altro sistema di dispatch con `Config.Dispatch.mode` = `'event'`, oppure disattivarlo con `'none'`.
 
 ### Il grimaldello si rompe sempre?
 
